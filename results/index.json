@@ -1,0 +1,42 @@
+{
+  "python": "3.14.6",
+  "sqlite": "3.53.3",
+  "rows": 20000,
+  "parameters": {
+    "kind": "transfer",
+    "start": "2026-03-01",
+    "stop": "2026-04-01"
+  },
+  "before": {
+    "plan": [
+      "SEARCH movements USING INDEX movements_posted_at (posted_at>? AND posted_at<?)"
+    ],
+    "ms": [
+      3.375027,
+      3.129942,
+      2.964492,
+      2.947282,
+      3.080663,
+      3.025062,
+      2.929735
+    ],
+    "median_ms": 3.025062
+  },
+  "after": {
+    "plan": [
+      "SEARCH movements USING COVERING INDEX ix_kind_date (type=? AND posted_at>? AND posted_at<?)"
+    ],
+    "ms": [
+      0.142693,
+      0.157242,
+      0.137778,
+      0.146686,
+      0.144956,
+      0.144761,
+      0.151555
+    ],
+    "median_ms": 0.144956
+  },
+  "matches": 200,
+  "equal": true
+}

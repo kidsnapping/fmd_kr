@@ -1,0 +1,1013 @@
+{
+  "1": [
+    {
+      "id": 2,
+      "posted_at": "2026-03-01T14:00:00.000000Z"
+    },
+    {
+      "id": 4,
+      "posted_at": "2026-03-02T02:00:00.000000Z"
+    },
+    {
+      "id": 6,
+      "posted_at": "2026-03-02T14:00:00.000000Z"
+    },
+    {
+      "id": 8,
+      "posted_at": "2026-03-03T02:00:00.000000Z"
+    },
+    {
+      "id": 10,
+      "posted_at": "2026-03-03T14:00:00.000000Z"
+    },
+    {
+      "id": 12,
+      "posted_at": "2026-03-04T02:00:00.000000Z"
+    },
+    {
+      "id": 14,
+      "posted_at": "2026-03-04T14:00:00.000000Z"
+    },
+    {
+      "id": 16,
+      "posted_at": "2026-03-05T02:00:00.000000Z"
+    },
+    {
+      "id": 18,
+      "posted_at": "2026-03-05T14:00:00.000000Z"
+    },
+    {
+      "id": 20,
+      "posted_at": "2026-03-06T02:00:00.000000Z"
+    },
+    {
+      "id": 22,
+      "posted_at": "2026-03-06T14:00:00.000000Z"
+    },
+    {
+      "id": 24,
+      "posted_at": "2026-03-07T02:00:00.000000Z"
+    },
+    {
+      "id": 26,
+      "posted_at": "2026-03-07T14:00:00.000000Z"
+    },
+    {
+      "id": 28,
+      "posted_at": "2026-03-08T02:00:00.000000Z"
+    },
+    {
+      "id": 30,
+      "posted_at": "2026-03-08T14:00:00.000000Z"
+    },
+    {
+      "id": 32,
+      "posted_at": "2026-03-09T02:00:00.000000Z"
+    },
+    {
+      "id": 34,
+      "posted_at": "2026-03-09T14:00:00.000000Z"
+    },
+    {
+      "id": 36,
+      "posted_at": "2026-03-10T02:00:00.000000Z"
+    },
+    {
+      "id": 38,
+      "posted_at": "2026-03-10T14:00:00.000000Z"
+    },
+    {
+      "id": 40,
+      "posted_at": "2026-03-11T02:00:00.000000Z"
+    },
+    {
+      "id": 42,
+      "posted_at": "2026-03-11T14:00:00.000000Z"
+    },
+    {
+      "id": 44,
+      "posted_at": "2026-03-12T02:00:00.000000Z"
+    },
+    {
+      "id": 46,
+      "posted_at": "2026-03-12T14:00:00.000000Z"
+    },
+    {
+      "id": 48,
+      "posted_at": "2026-03-13T02:00:00.000000Z"
+    },
+    {
+      "id": 50,
+      "posted_at": "2026-03-13T14:00:00.000000Z"
+    },
+    {
+      "id": 52,
+      "posted_at": "2026-03-14T02:00:00.000000Z"
+    },
+    {
+      "id": 54,
+      "posted_at": "2026-03-14T14:00:00.000000Z"
+    },
+    {
+      "id": 56,
+      "posted_at": "2026-03-15T02:00:00.000000Z"
+    },
+    {
+      "id": 58,
+      "posted_at": "2026-03-15T14:00:00.000000Z"
+    },
+    {
+      "id": 60,
+      "posted_at": "2026-03-16T02:00:00.000000Z"
+    },
+    {
+      "id": 62,
+      "posted_at": "2026-03-16T14:00:00.000000Z"
+    },
+    {
+      "id": 64,
+      "posted_at": "2026-03-17T02:00:00.000000Z"
+    },
+    {
+      "id": 66,
+      "posted_at": "2026-03-17T14:00:00.000000Z"
+    },
+    {
+      "id": 68,
+      "posted_at": "2026-03-18T02:00:00.000000Z"
+    },
+    {
+      "id": 70,
+      "posted_at": "2026-03-18T14:00:00.000000Z"
+    },
+    {
+      "id": 72,
+      "posted_at": "2026-03-19T02:00:00.000000Z"
+    },
+    {
+      "id": 74,
+      "posted_at": "2026-03-19T14:00:00.000000Z"
+    },
+    {
+      "id": 76,
+      "posted_at": "2026-03-20T02:00:00.000000Z"
+    },
+    {
+      "id": 78,
+      "posted_at": "2026-03-20T14:00:00.000000Z"
+    },
+    {
+      "id": 80,
+      "posted_at": "2026-03-21T02:00:00.000000Z"
+    },
+    {
+      "id": 82,
+      "posted_at": "2026-03-21T14:00:00.000000Z"
+    },
+    {
+      "id": 84,
+      "posted_at": "2026-03-22T02:00:00.000000Z"
+    },
+    {
+      "id": 86,
+      "posted_at": "2026-03-22T14:00:00.000000Z"
+    },
+    {
+      "id": 88,
+      "posted_at": "2026-03-23T02:00:00.000000Z"
+    },
+    {
+      "id": 90,
+      "posted_at": "2026-03-23T14:00:00.000000Z"
+    },
+    {
+      "id": 92,
+      "posted_at": "2026-03-24T02:00:00.000000Z"
+    },
+    {
+      "id": 94,
+      "posted_at": "2026-03-24T14:00:00.000000Z"
+    },
+    {
+      "id": 96,
+      "posted_at": "2026-03-25T02:00:00.000000Z"
+    },
+    {
+      "id": 98,
+      "posted_at": "2026-03-25T14:00:00.000000Z"
+    },
+    {
+      "id": 100,
+      "posted_at": "2026-03-26T02:00:00.000000Z"
+    },
+    {
+      "id": 102,
+      "posted_at": "2026-03-26T14:00:00.000000Z"
+    },
+    {
+      "id": 104,
+      "posted_at": "2026-03-27T02:00:00.000000Z"
+    },
+    {
+      "id": 106,
+      "posted_at": "2026-03-27T14:00:00.000000Z"
+    },
+    {
+      "id": 108,
+      "posted_at": "2026-03-28T02:00:00.000000Z"
+    },
+    {
+      "id": 110,
+      "posted_at": "2026-03-28T14:00:00.000000Z"
+    },
+    {
+      "id": 112,
+      "posted_at": "2026-03-29T02:00:00.000000Z"
+    },
+    {
+      "id": 114,
+      "posted_at": "2026-03-29T14:00:00.000000Z"
+    },
+    {
+      "id": 116,
+      "posted_at": "2026-03-30T02:00:00.000000Z"
+    },
+    {
+      "id": 118,
+      "posted_at": "2026-03-30T14:00:00.000000Z"
+    },
+    {
+      "id": 120,
+      "posted_at": "2026-03-31T02:00:00.000000Z"
+    },
+    {
+      "id": 122,
+      "posted_at": "2026-03-31T14:00:00.000000Z"
+    }
+  ],
+  "2": [
+    {
+      "sku": "B01",
+      "name": "Болт М8"
+    },
+    {
+      "sku": "B02",
+      "name": "Болт М10"
+    }
+  ],
+  "3": [
+    {
+      "id": 1,
+      "source": null,
+      "target": "A"
+    },
+    {
+      "id": 2,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 3,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 4,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 5,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 6,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 7,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 8,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 9,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 10,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 11,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 12,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 13,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 14,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 15,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 16,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 17,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 18,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 19,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 20,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 21,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 22,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 23,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 24,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 25,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 26,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 27,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 28,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 29,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 30,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 31,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 32,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 33,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 34,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 35,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 36,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 37,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 38,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 39,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 40,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 41,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 42,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 43,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 44,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 45,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 46,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 47,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 48,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 49,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 50,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 51,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 52,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 53,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 54,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 55,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 56,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 57,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 58,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 59,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 60,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 61,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 62,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 63,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 64,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 65,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 66,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 67,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 68,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 69,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 70,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 71,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 72,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 73,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 74,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 75,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 76,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 77,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 78,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 79,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 80,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 81,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 82,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 83,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 84,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 85,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 86,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 87,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 88,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 89,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 90,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 91,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 92,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 93,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 94,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 95,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 96,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 97,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 98,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 99,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 100,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 101,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 102,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 103,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 104,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 105,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 106,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 107,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 108,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 109,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 110,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 111,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 112,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 113,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 114,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 115,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 116,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 117,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 118,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 119,
+      "source": "B",
+      "target": null
+    },
+    {
+      "id": 120,
+      "source": "A",
+      "target": "C"
+    },
+    {
+      "id": 121,
+      "source": "C",
+      "target": null
+    },
+    {
+      "id": 122,
+      "source": "B",
+      "target": "C"
+    },
+    {
+      "id": 123,
+      "source": null,
+      "target": "C"
+    }
+  ],
+  "4": [
+    {
+      "sku": "B01",
+      "quantity_milli": 2000
+    }
+  ],
+  "5": [
+    {
+      "sku": "B01",
+      "balance": 14000
+    },
+    {
+      "sku": "B02",
+      "balance": 8000
+    },
+    {
+      "sku": "D01",
+      "balance": 3000
+    },
+    {
+      "sku": "D02",
+      "balance": 7000
+    },
+    {
+      "sku": "G01",
+      "balance": 6000
+    },
+    {
+      "sku": "G02",
+      "balance": 9000
+    },
+    {
+      "sku": "K01",
+      "balance": 6000
+    },
+    {
+      "sku": "P01",
+      "balance": 5000
+    },
+    {
+      "sku": "S01",
+      "balance": 12000
+    },
+    {
+      "sku": "S02",
+      "balance": 10000
+    },
+    {
+      "sku": "V01",
+      "balance": 5000
+    },
+    {
+      "sku": "V02",
+      "balance": 9000
+    }
+  ],
+  "6": [
+    {
+      "type": "issue",
+      "documents": 60
+    },
+    {
+      "type": "receipt",
+      "documents": 2
+    },
+    {
+      "type": "transfer",
+      "documents": 61
+    }
+  ],
+  "7": [
+    {
+      "sku": "B01",
+      "transfers": 24
+    },
+    {
+      "sku": "B02",
+      "transfers": 6
+    },
+    {
+      "sku": "G01",
+      "transfers": 6
+    },
+    {
+      "sku": "G02",
+      "transfers": 6
+    },
+    {
+      "sku": "S01",
+      "transfers": 6
+    },
+    {
+      "sku": "S02",
+      "transfers": 6
+    },
+    {
+      "sku": "D01",
+      "transfers": 4
+    },
+    {
+      "sku": "D02",
+      "transfers": 4
+    },
+    {
+      "sku": "K01",
+      "transfers": 4
+    },
+    {
+      "sku": "P01",
+      "transfers": 4
+    },
+    {
+      "sku": "V01",
+      "transfers": 4
+    },
+    {
+      "sku": "V02",
+      "transfers": 4
+    }
+  ],
+  "8": [
+    {
+      "code": "C",
+      "short_items": 1,
+      "shortage_milli": 2000
+    }
+  ],
+  "9": [],
+  "10": [
+    {
+      "code": "A"
+    },
+    {
+      "code": "B"
+    }
+  ],
+  "11": 1,
+  "12": 1
+}

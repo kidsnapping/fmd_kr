@@ -1,0 +1,1732 @@
+{
+  "movements": [
+    {
+      "id": 1,
+      "type": "receipt",
+      "posted_at": "2026-03-01T08:00:00.000000Z",
+      "source_warehouse_id": null,
+      "destination_warehouse_id": 1,
+      "note": "Начальная поставка"
+    },
+    {
+      "id": 2,
+      "type": "transfer",
+      "posted_at": "2026-03-01T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 3,
+      "type": "issue",
+      "posted_at": "2026-03-01T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 4,
+      "type": "transfer",
+      "posted_at": "2026-03-02T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 5,
+      "type": "issue",
+      "posted_at": "2026-03-02T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 6,
+      "type": "transfer",
+      "posted_at": "2026-03-02T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 7,
+      "type": "issue",
+      "posted_at": "2026-03-02T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 8,
+      "type": "transfer",
+      "posted_at": "2026-03-03T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 9,
+      "type": "issue",
+      "posted_at": "2026-03-03T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 10,
+      "type": "transfer",
+      "posted_at": "2026-03-03T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 11,
+      "type": "issue",
+      "posted_at": "2026-03-03T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 12,
+      "type": "transfer",
+      "posted_at": "2026-03-04T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 13,
+      "type": "issue",
+      "posted_at": "2026-03-04T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 14,
+      "type": "transfer",
+      "posted_at": "2026-03-04T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 15,
+      "type": "issue",
+      "posted_at": "2026-03-04T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 16,
+      "type": "transfer",
+      "posted_at": "2026-03-05T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 17,
+      "type": "issue",
+      "posted_at": "2026-03-05T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 18,
+      "type": "transfer",
+      "posted_at": "2026-03-05T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 19,
+      "type": "issue",
+      "posted_at": "2026-03-05T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 20,
+      "type": "transfer",
+      "posted_at": "2026-03-06T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 21,
+      "type": "issue",
+      "posted_at": "2026-03-06T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 22,
+      "type": "transfer",
+      "posted_at": "2026-03-06T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 23,
+      "type": "issue",
+      "posted_at": "2026-03-06T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 24,
+      "type": "transfer",
+      "posted_at": "2026-03-07T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 25,
+      "type": "issue",
+      "posted_at": "2026-03-07T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 26,
+      "type": "transfer",
+      "posted_at": "2026-03-07T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 27,
+      "type": "issue",
+      "posted_at": "2026-03-07T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 28,
+      "type": "transfer",
+      "posted_at": "2026-03-08T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 29,
+      "type": "issue",
+      "posted_at": "2026-03-08T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 30,
+      "type": "transfer",
+      "posted_at": "2026-03-08T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 31,
+      "type": "issue",
+      "posted_at": "2026-03-08T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 32,
+      "type": "transfer",
+      "posted_at": "2026-03-09T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 33,
+      "type": "issue",
+      "posted_at": "2026-03-09T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 34,
+      "type": "transfer",
+      "posted_at": "2026-03-09T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 35,
+      "type": "issue",
+      "posted_at": "2026-03-09T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 36,
+      "type": "transfer",
+      "posted_at": "2026-03-10T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 37,
+      "type": "issue",
+      "posted_at": "2026-03-10T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 38,
+      "type": "transfer",
+      "posted_at": "2026-03-10T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 39,
+      "type": "issue",
+      "posted_at": "2026-03-10T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 40,
+      "type": "transfer",
+      "posted_at": "2026-03-11T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 41,
+      "type": "issue",
+      "posted_at": "2026-03-11T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 42,
+      "type": "transfer",
+      "posted_at": "2026-03-11T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 43,
+      "type": "issue",
+      "posted_at": "2026-03-11T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 44,
+      "type": "transfer",
+      "posted_at": "2026-03-12T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 45,
+      "type": "issue",
+      "posted_at": "2026-03-12T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 46,
+      "type": "transfer",
+      "posted_at": "2026-03-12T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 47,
+      "type": "issue",
+      "posted_at": "2026-03-12T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 48,
+      "type": "transfer",
+      "posted_at": "2026-03-13T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 49,
+      "type": "issue",
+      "posted_at": "2026-03-13T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 50,
+      "type": "transfer",
+      "posted_at": "2026-03-13T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 51,
+      "type": "issue",
+      "posted_at": "2026-03-13T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 52,
+      "type": "transfer",
+      "posted_at": "2026-03-14T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 53,
+      "type": "issue",
+      "posted_at": "2026-03-14T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 54,
+      "type": "transfer",
+      "posted_at": "2026-03-14T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 55,
+      "type": "issue",
+      "posted_at": "2026-03-14T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 56,
+      "type": "transfer",
+      "posted_at": "2026-03-15T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 57,
+      "type": "issue",
+      "posted_at": "2026-03-15T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 58,
+      "type": "transfer",
+      "posted_at": "2026-03-15T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 59,
+      "type": "issue",
+      "posted_at": "2026-03-15T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 60,
+      "type": "transfer",
+      "posted_at": "2026-03-16T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 61,
+      "type": "issue",
+      "posted_at": "2026-03-16T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 62,
+      "type": "transfer",
+      "posted_at": "2026-03-16T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 63,
+      "type": "issue",
+      "posted_at": "2026-03-16T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 64,
+      "type": "transfer",
+      "posted_at": "2026-03-17T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 65,
+      "type": "issue",
+      "posted_at": "2026-03-17T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 66,
+      "type": "transfer",
+      "posted_at": "2026-03-17T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 67,
+      "type": "issue",
+      "posted_at": "2026-03-17T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 68,
+      "type": "transfer",
+      "posted_at": "2026-03-18T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 69,
+      "type": "issue",
+      "posted_at": "2026-03-18T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 70,
+      "type": "transfer",
+      "posted_at": "2026-03-18T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 71,
+      "type": "issue",
+      "posted_at": "2026-03-18T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 72,
+      "type": "transfer",
+      "posted_at": "2026-03-19T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 73,
+      "type": "issue",
+      "posted_at": "2026-03-19T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 74,
+      "type": "transfer",
+      "posted_at": "2026-03-19T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 75,
+      "type": "issue",
+      "posted_at": "2026-03-19T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 76,
+      "type": "transfer",
+      "posted_at": "2026-03-20T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 77,
+      "type": "issue",
+      "posted_at": "2026-03-20T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 78,
+      "type": "transfer",
+      "posted_at": "2026-03-20T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 79,
+      "type": "issue",
+      "posted_at": "2026-03-20T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 80,
+      "type": "transfer",
+      "posted_at": "2026-03-21T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 81,
+      "type": "issue",
+      "posted_at": "2026-03-21T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 82,
+      "type": "transfer",
+      "posted_at": "2026-03-21T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 83,
+      "type": "issue",
+      "posted_at": "2026-03-21T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 84,
+      "type": "transfer",
+      "posted_at": "2026-03-22T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 85,
+      "type": "issue",
+      "posted_at": "2026-03-22T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 86,
+      "type": "transfer",
+      "posted_at": "2026-03-22T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 87,
+      "type": "issue",
+      "posted_at": "2026-03-22T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 88,
+      "type": "transfer",
+      "posted_at": "2026-03-23T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 89,
+      "type": "issue",
+      "posted_at": "2026-03-23T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 90,
+      "type": "transfer",
+      "posted_at": "2026-03-23T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 91,
+      "type": "issue",
+      "posted_at": "2026-03-23T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 92,
+      "type": "transfer",
+      "posted_at": "2026-03-24T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 93,
+      "type": "issue",
+      "posted_at": "2026-03-24T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 94,
+      "type": "transfer",
+      "posted_at": "2026-03-24T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 95,
+      "type": "issue",
+      "posted_at": "2026-03-24T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 96,
+      "type": "transfer",
+      "posted_at": "2026-03-25T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 97,
+      "type": "issue",
+      "posted_at": "2026-03-25T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 98,
+      "type": "transfer",
+      "posted_at": "2026-03-25T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 99,
+      "type": "issue",
+      "posted_at": "2026-03-25T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 100,
+      "type": "transfer",
+      "posted_at": "2026-03-26T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 101,
+      "type": "issue",
+      "posted_at": "2026-03-26T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 102,
+      "type": "transfer",
+      "posted_at": "2026-03-26T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 103,
+      "type": "issue",
+      "posted_at": "2026-03-26T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 104,
+      "type": "transfer",
+      "posted_at": "2026-03-27T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 105,
+      "type": "issue",
+      "posted_at": "2026-03-27T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 106,
+      "type": "transfer",
+      "posted_at": "2026-03-27T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 107,
+      "type": "issue",
+      "posted_at": "2026-03-27T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 108,
+      "type": "transfer",
+      "posted_at": "2026-03-28T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 109,
+      "type": "issue",
+      "posted_at": "2026-03-28T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 110,
+      "type": "transfer",
+      "posted_at": "2026-03-28T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 111,
+      "type": "issue",
+      "posted_at": "2026-03-28T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 112,
+      "type": "transfer",
+      "posted_at": "2026-03-29T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 113,
+      "type": "issue",
+      "posted_at": "2026-03-29T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 114,
+      "type": "transfer",
+      "posted_at": "2026-03-29T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 115,
+      "type": "issue",
+      "posted_at": "2026-03-29T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 116,
+      "type": "transfer",
+      "posted_at": "2026-03-30T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 117,
+      "type": "issue",
+      "posted_at": "2026-03-30T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 118,
+      "type": "transfer",
+      "posted_at": "2026-03-30T14:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 119,
+      "type": "issue",
+      "posted_at": "2026-03-30T20:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 120,
+      "type": "transfer",
+      "posted_at": "2026-03-31T02:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 3,
+      "note": null
+    },
+    {
+      "id": 121,
+      "type": "issue",
+      "posted_at": "2026-03-31T08:00:00.000000Z",
+      "source_warehouse_id": 3,
+      "destination_warehouse_id": null,
+      "note": null
+    },
+    {
+      "id": 122,
+      "type": "transfer",
+      "posted_at": "2026-03-31T14:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": 3,
+      "note": "Пополнение южного склада"
+    }
+  ],
+  "movement_lines": [
+    {
+      "movement_id": 1,
+      "product_id": 1,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 2,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 3,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 4,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 5,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 6,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 7,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 8,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 9,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 10,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 11,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 12,
+      "quantity_milli": 200000
+    },
+    {
+      "movement_id": 2,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 3,
+      "product_id": 1,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 4,
+      "product_id": 1,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 5,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 6,
+      "product_id": 2,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 7,
+      "product_id": 2,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 8,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 8,
+      "product_id": 2,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 9,
+      "product_id": 2,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 10,
+      "product_id": 3,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 11,
+      "product_id": 3,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 12,
+      "product_id": 3,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 13,
+      "product_id": 3,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 14,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 14,
+      "product_id": 4,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 15,
+      "product_id": 4,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 16,
+      "product_id": 4,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 17,
+      "product_id": 4,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 18,
+      "product_id": 5,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 19,
+      "product_id": 5,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 20,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 20,
+      "product_id": 5,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 21,
+      "product_id": 5,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 22,
+      "product_id": 6,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 23,
+      "product_id": 6,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 24,
+      "product_id": 6,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 25,
+      "product_id": 6,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 26,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 26,
+      "product_id": 7,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 27,
+      "product_id": 7,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 28,
+      "product_id": 7,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 29,
+      "product_id": 7,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 30,
+      "product_id": 8,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 31,
+      "product_id": 8,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 32,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 32,
+      "product_id": 8,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 33,
+      "product_id": 8,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 34,
+      "product_id": 9,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 35,
+      "product_id": 9,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 36,
+      "product_id": 9,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 37,
+      "product_id": 9,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 38,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 38,
+      "product_id": 10,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 39,
+      "product_id": 10,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 40,
+      "product_id": 10,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 41,
+      "product_id": 10,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 42,
+      "product_id": 11,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 43,
+      "product_id": 11,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 44,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 44,
+      "product_id": 11,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 45,
+      "product_id": 11,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 46,
+      "product_id": 12,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 47,
+      "product_id": 12,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 48,
+      "product_id": 12,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 49,
+      "product_id": 12,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 50,
+      "product_id": 1,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 51,
+      "product_id": 1,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 52,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 53,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 54,
+      "product_id": 2,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 55,
+      "product_id": 2,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 56,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 56,
+      "product_id": 2,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 57,
+      "product_id": 2,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 58,
+      "product_id": 3,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 59,
+      "product_id": 3,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 60,
+      "product_id": 3,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 61,
+      "product_id": 3,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 62,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 62,
+      "product_id": 4,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 63,
+      "product_id": 4,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 64,
+      "product_id": 4,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 65,
+      "product_id": 4,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 66,
+      "product_id": 5,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 67,
+      "product_id": 5,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 68,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 68,
+      "product_id": 5,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 69,
+      "product_id": 5,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 70,
+      "product_id": 6,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 71,
+      "product_id": 6,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 72,
+      "product_id": 6,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 73,
+      "product_id": 6,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 74,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 74,
+      "product_id": 7,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 75,
+      "product_id": 7,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 76,
+      "product_id": 7,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 77,
+      "product_id": 7,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 78,
+      "product_id": 8,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 79,
+      "product_id": 8,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 80,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 80,
+      "product_id": 8,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 81,
+      "product_id": 8,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 82,
+      "product_id": 9,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 83,
+      "product_id": 9,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 84,
+      "product_id": 9,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 85,
+      "product_id": 9,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 86,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 86,
+      "product_id": 10,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 87,
+      "product_id": 10,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 88,
+      "product_id": 10,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 89,
+      "product_id": 10,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 90,
+      "product_id": 11,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 91,
+      "product_id": 11,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 92,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 92,
+      "product_id": 11,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 93,
+      "product_id": 11,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 94,
+      "product_id": 12,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 95,
+      "product_id": 12,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 96,
+      "product_id": 12,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 97,
+      "product_id": 12,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 98,
+      "product_id": 1,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 99,
+      "product_id": 1,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 100,
+      "product_id": 1,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 101,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 102,
+      "product_id": 2,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 103,
+      "product_id": 2,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 104,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 104,
+      "product_id": 2,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 105,
+      "product_id": 2,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 106,
+      "product_id": 3,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 107,
+      "product_id": 3,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 108,
+      "product_id": 3,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 109,
+      "product_id": 3,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 110,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 110,
+      "product_id": 4,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 111,
+      "product_id": 4,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 112,
+      "product_id": 4,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 113,
+      "product_id": 4,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 114,
+      "product_id": 5,
+      "quantity_milli": 3000
+    },
+    {
+      "movement_id": 115,
+      "product_id": 5,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 116,
+      "product_id": 1,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 116,
+      "product_id": 5,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 117,
+      "product_id": 5,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 118,
+      "product_id": 6,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 119,
+      "product_id": 6,
+      "quantity_milli": 1000
+    },
+    {
+      "movement_id": 120,
+      "product_id": 6,
+      "quantity_milli": 6000
+    },
+    {
+      "movement_id": 121,
+      "product_id": 6,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 122,
+      "product_id": 1,
+      "quantity_milli": 10000
+    }
+  ]
+}

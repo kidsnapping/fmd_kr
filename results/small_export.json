@@ -1,0 +1,55 @@
+{
+  "movements": [
+    {
+      "id": 1,
+      "type": "receipt",
+      "posted_at": "2026-03-01T08:00:00.000000Z",
+      "source_warehouse_id": null,
+      "destination_warehouse_id": 1,
+      "note": "Начальная поставка"
+    },
+    {
+      "id": 2,
+      "type": "transfer",
+      "posted_at": "2026-03-02T08:00:00.000000Z",
+      "source_warehouse_id": 1,
+      "destination_warehouse_id": 2,
+      "note": null
+    },
+    {
+      "id": 3,
+      "type": "issue",
+      "posted_at": "2026-03-03T08:00:00.000000Z",
+      "source_warehouse_id": 2,
+      "destination_warehouse_id": null,
+      "note": null
+    }
+  ],
+  "movement_lines": [
+    {
+      "movement_id": 1,
+      "product_id": 1,
+      "quantity_milli": 10000
+    },
+    {
+      "movement_id": 1,
+      "product_id": 2,
+      "quantity_milli": 5000
+    },
+    {
+      "movement_id": 2,
+      "product_id": 1,
+      "quantity_milli": 4000
+    },
+    {
+      "movement_id": 2,
+      "product_id": 2,
+      "quantity_milli": 2000
+    },
+    {
+      "movement_id": 3,
+      "product_id": 1,
+      "quantity_milli": 3000
+    }
+  ]
+}

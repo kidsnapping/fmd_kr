@@ -1,0 +1,56 @@
+{
+  "daily": [
+    {
+      "day": "2026-03-01",
+      "unit": "шт.",
+      "transferred": 0,
+      "issued": 0
+    },
+    {
+      "day": "2026-03-02",
+      "unit": "шт.",
+      "transferred": 6000,
+      "issued": 0
+    },
+    {
+      "day": "2026-03-03",
+      "unit": "шт.",
+      "transferred": 0,
+      "issued": 3000
+    }
+  ],
+  "frequency": [
+    {
+      "sku": "B01",
+      "transfers": 1
+    },
+    {
+      "sku": "G01",
+      "transfers": 1
+    }
+  ],
+  "shares": [
+    {
+      "code": "A",
+      "unit": "шт.",
+      "transferred": 6000,
+      "issued": 0,
+      "percent": 100.0
+    },
+    {
+      "code": "B",
+      "unit": "шт.",
+      "transferred": 0,
+      "issued": 3000,
+      "percent": 0.0
+    }
+  ],
+  "totals": [
+    {
+      "unit": "шт.",
+      "facts": 5,
+      "transferred": 6000,
+      "issued": 3000
+    }
+  ]
+}

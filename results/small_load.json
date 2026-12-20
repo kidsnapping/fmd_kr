@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "products": 3,
+    "warehouses": 2,
+    "movements": 3,
+    "movement_lines": 5,
+    "stock_balances": 4
+  },
+  "total": 17,
+  "errors": [
+    {
+      "source": "stock.json/documents",
+      "position": 4,
+      "reason": "неизвестная ссылка X99"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "stores": {
+    "A": "Центральный",
+    "B": "Северный"
+  },
+  "documents": [
+    {
+      "number": 1,
+      "kind": "receipt",
+      "time": "2026-03-01T08:00:00Z",
+      "source": null,
+      "target": "A",
+      "note": "Начальная поставка",
+      "lines": [
+        {
+          "article": "B01",
+          "amount": "10"
+        },
+        {
+          "article": "G01",
+          "amount": "5"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "kind": "transfer",
+      "time": "2026-03-02T08:00:00Z",
+      "source": "A",
+      "target": "B",
+      "note": null,
+      "lines": [
+        {
+          "article": "B01",
+          "amount": "4"
+        },
+        {
+          "article": "G01",
+          "amount": "2"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "kind": "issue",
+      "time": "2026-03-03T08:00:00Z",
+      "source": "B",
+      "target": null,
+      "note": null,
+      "lines": [
+        {
+          "article": "B01",
+          "amount": "3"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "kind": "transfer",
+      "time": "2026-03-04T08:00:00Z",
+      "source": "A",
+      "target": "B",
+      "note": null,
+      "lines": [
+        {
+          "article": "X99",
+          "amount": "1"
+        }
+      ]
+    }
+  ]
+}

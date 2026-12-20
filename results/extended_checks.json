@@ -1,0 +1,405 @@
+{
+  "baseline": {
+    "counts": {
+      "products": 3,
+      "warehouses": 2,
+      "movements": 3,
+      "movement_lines": 5,
+      "stock_balances": 4
+    },
+    "total": 17,
+    "errors": [
+      {
+        "source": "stock.json/documents",
+        "position": 4,
+        "reason": "неизвестная ссылка X99"
+      }
+    ],
+    "balances": [
+      {
+        "code": "A",
+        "sku": "B01",
+        "quantity_milli": 6000
+      },
+      {
+        "code": "A",
+        "sku": "G01",
+        "quantity_milli": 3000
+      },
+      {
+        "code": "B",
+        "sku": "B01",
+        "quantity_milli": 1000
+      },
+      {
+        "code": "B",
+        "sku": "G01",
+        "quantity_milli": 2000
+      }
+    ]
+  },
+  "replay": {
+    "counts": {
+      "products": 3,
+      "warehouses": 2,
+      "movements": 3,
+      "movement_lines": 5,
+      "stock_balances": 4
+    },
+    "total": 17,
+    "errors": [
+      {
+        "source": "stock.json/documents",
+        "position": 4,
+        "reason": "неизвестная ссылка X99"
+      }
+    ],
+    "balances": [
+      {
+        "code": "A",
+        "sku": "B01",
+        "quantity_milli": 6000
+      },
+      {
+        "code": "A",
+        "sku": "G01",
+        "quantity_milli": 3000
+      },
+      {
+        "code": "B",
+        "sku": "B01",
+        "quantity_milli": 1000
+      },
+      {
+        "code": "B",
+        "sku": "G01",
+        "quantity_milli": 2000
+      }
+    ]
+  },
+  "reverse_lines": {
+    "counts": {
+      "products": 3,
+      "warehouses": 2,
+      "movements": 3,
+      "movement_lines": 5,
+      "stock_balances": 4
+    },
+    "total": 17,
+    "errors": [
+      {
+        "source": "stock.json/documents",
+        "position": 4,
+        "reason": "неизвестная ссылка X99"
+      }
+    ],
+    "balances": [
+      {
+        "code": "A",
+        "sku": "B01",
+        "quantity_milli": 6000
+      },
+      {
+        "code": "A",
+        "sku": "G01",
+        "quantity_milli": 3000
+      },
+      {
+        "code": "B",
+        "sku": "B01",
+        "quantity_milli": 1000
+      },
+      {
+        "code": "B",
+        "sku": "G01",
+        "quantity_milli": 2000
+      }
+    ]
+  },
+  "changed": {
+    "counts": {
+      "products": 3,
+      "warehouses": 2,
+      "movements": 3,
+      "movement_lines": 5,
+      "stock_balances": 4
+    },
+    "total": 17,
+    "errors": [
+      {
+        "source": "stock.json/documents",
+        "position": 2,
+        "reason": "конфликт документа 2"
+      },
+      {
+        "source": "stock.json/documents",
+        "position": 4,
+        "reason": "неизвестная ссылка X99"
+      }
+    ],
+    "balances": [
+      {
+        "code": "A",
+        "sku": "B01",
+        "quantity_milli": 6000
+      },
+      {
+        "code": "A",
+        "sku": "G01",
+        "quantity_milli": 3000
+      },
+      {
+        "code": "B",
+        "sku": "B01",
+        "quantity_milli": 1000
+      },
+      {
+        "code": "B",
+        "sku": "G01",
+        "quantity_milli": 2000
+      }
+    ]
+  },
+  "out_of_order": {
+    "counts": {
+      "products": 3,
+      "warehouses": 2,
+      "movements": 1,
+      "movement_lines": 2,
+      "stock_balances": 2
+    },
+    "total": 10,
+    "errors": [
+      {
+        "source": "stock.json/documents",
+        "position": 1,
+        "reason": "Строка 1, товар B01 (Болт М8): недостаточно товара на складе A: доступно 0 шт., запрошено 4 шт.; Строка 2, товар G01 (Гайка М8): недостаточно товара на складе A: доступно 0 шт., запрошено 2 шт."
+      },
+      {
+        "source": "stock.json/documents",
+        "position": 3,
+        "reason": "Строка 1, товар B01 (Болт М8): недостаточно товара на складе B: доступно 0 шт., запрошено 3 шт."
+      },
+      {
+        "source": "stock.json/documents",
+        "position": 4,
+        "reason": "неизвестная ссылка X99"
+      }
+    ],
+    "balances": [
+      {
+        "code": "A",
+        "sku": "B01",
+        "quantity_milli": 10000
+      },
+      {
+        "code": "A",
+        "sku": "G01",
+        "quantity_milli": 5000
+      }
+    ]
+  },
+  "new_id": {
+    "counts": {
+      "products": 3,
+      "warehouses": 2,
+      "movements": 4,
+      "movement_lines": 7,
+      "stock_balances": 4
+    },
+    "total": 20,
+    "errors": [
+      {
+        "source": "stock.json/documents",
+        "position": 4,
+        "reason": "неизвестная ссылка X99"
+      }
+    ],
+    "balances": [
+      {
+        "code": "A",
+        "sku": "B01",
+        "quantity_milli": 2000
+      },
+      {
+        "code": "A",
+        "sku": "G01",
+        "quantity_milli": 1000
+      },
+      {
+        "code": "B",
+        "sku": "B01",
+        "quantity_milli": 5000
+      },
+      {
+        "code": "B",
+        "sku": "G01",
+        "quantity_milli": 4000
+      }
+    ]
+  },
+  "thresholds": {
+    "1": [],
+    "3": [
+      {
+        "code": "C",
+        "short_items": 1,
+        "shortage_milli": 2000
+      }
+    ],
+    "4": [
+      {
+        "code": "C",
+        "short_items": 3,
+        "shortage_milli": 5000
+      },
+      {
+        "code": "B",
+        "short_items": 1,
+        "shortage_milli": 1000
+      }
+    ],
+    "5": [
+      {
+        "code": "C",
+        "short_items": 4,
+        "shortage_milli": 9000
+      },
+      {
+        "code": "B",
+        "short_items": 1,
+        "shortage_milli": 2000
+      }
+    ],
+    "8": [
+      {
+        "code": "C",
+        "short_items": 10,
+        "shortage_milli": 34000
+      },
+      {
+        "code": "B",
+        "short_items": 6,
+        "shortage_milli": 16000
+      }
+    ]
+  },
+  "routes": [
+    {
+      "source": null,
+      "target": "A",
+      "documents": 1,
+      "lines": 12,
+      "total_milli": 2400000
+    },
+    {
+      "source": "A",
+      "target": "B",
+      "documents": 30,
+      "lines": 37,
+      "total_milli": 134000
+    },
+    {
+      "source": "A",
+      "target": "C",
+      "documents": 30,
+      "lines": 40,
+      "total_milli": 140000
+    },
+    {
+      "source": "B",
+      "target": null,
+      "documents": 30,
+      "lines": 30,
+      "total_milli": 30000
+    },
+    {
+      "source": "B",
+      "target": "C",
+      "documents": 1,
+      "lines": 1,
+      "total_milli": 10000
+    },
+    {
+      "source": "C",
+      "target": null,
+      "documents": 30,
+      "lines": 30,
+      "total_milli": 60000
+    }
+  ],
+  "frequency": [
+    {
+      "sku": "B01",
+      "name": "Болт М8",
+      "documents": 24,
+      "total_milli": 68000
+    },
+    {
+      "sku": "S01",
+      "name": "Шайба М8",
+      "documents": 6,
+      "total_milli": 28000
+    },
+    {
+      "sku": "G02",
+      "name": "Гайка М10",
+      "documents": 6,
+      "total_milli": 27000
+    },
+    {
+      "sku": "S02",
+      "name": "Шайба М10",
+      "documents": 6,
+      "total_milli": 24000
+    },
+    {
+      "sku": "G01",
+      "name": "Гайка М8",
+      "documents": 6,
+      "total_milli": 21000
+    },
+    {
+      "sku": "B02",
+      "name": "Болт М10",
+      "documents": 6,
+      "total_milli": 20000
+    },
+    {
+      "sku": "D02",
+      "name": "Дюбель 8 мм",
+      "documents": 4,
+      "total_milli": 20000
+    },
+    {
+      "sku": "V02",
+      "name": "Винт М5",
+      "documents": 4,
+      "total_milli": 19000
+    },
+    {
+      "sku": "V01",
+      "name": "Винт М4",
+      "documents": 4,
+      "total_milli": 16000
+    },
+    {
+      "sku": "P01",
+      "name": "Петля",
+      "documents": 4,
+      "total_milli": 16000
+    },
+    {
+      "sku": "K01",
+      "name": "Кронштейн",
+      "documents": 4,
+      "total_milli": 13000
+    },
+    {
+      "sku": "D01",
+      "name": "Дюбель 6 мм",
+      "documents": 4,
+      "total_milli": 12000
+    }
+  ]
+}

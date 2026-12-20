@@ -1,0 +1,103 @@
+{
+  "1": [
+    {
+      "id": 2,
+      "posted_at": "2026-03-02T08:00:00.000000Z"
+    }
+  ],
+  "2": [
+    {
+      "sku": "B01",
+      "name": "Болт М8"
+    }
+  ],
+  "3": [
+    {
+      "id": 1,
+      "source": null,
+      "target": "A"
+    },
+    {
+      "id": 2,
+      "source": "A",
+      "target": "B"
+    },
+    {
+      "id": 3,
+      "source": "B",
+      "target": null
+    }
+  ],
+  "4": [
+    {
+      "sku": "B01",
+      "quantity_milli": 4000
+    },
+    {
+      "sku": "G01",
+      "quantity_milli": 2000
+    }
+  ],
+  "5": [
+    {
+      "sku": "B01",
+      "balance": 1000
+    },
+    {
+      "sku": "G01",
+      "balance": 2000
+    },
+    {
+      "sku": "S01",
+      "balance": 0
+    }
+  ],
+  "6": [
+    {
+      "type": "issue",
+      "documents": 1
+    },
+    {
+      "type": "receipt",
+      "documents": 1
+    },
+    {
+      "type": "transfer",
+      "documents": 1
+    }
+  ],
+  "7": [
+    {
+      "sku": "B01",
+      "transfers": 1
+    },
+    {
+      "sku": "G01",
+      "transfers": 1
+    }
+  ],
+  "8": [
+    {
+      "code": "B",
+      "short_items": 3,
+      "shortage_milli": 6000
+    },
+    {
+      "code": "A",
+      "short_items": 1,
+      "shortage_milli": 3000
+    }
+  ],
+  "9": [
+    {
+      "sku": "S01"
+    }
+  ],
+  "10": [
+    {
+      "code": "A"
+    }
+  ],
+  "11": 1,
+  "12": 1
+}
